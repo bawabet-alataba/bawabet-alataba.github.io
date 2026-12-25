@@ -12,6 +12,8 @@ img{display:block;max-width:100%}
 .hd-row{height:56px;display:flex;align-items:center;gap:6px;padding:0 14px;border-bottom:1px solid var(--line);background:var(--cream)}
 .brand{display:flex;align-items:center;gap:9px;font-weight:800;font-size:17px;color:var(--navy)}
 .brand img{width:30px;height:30px}
+.brand img.lockup{width:auto;height:44px;border-radius:0}
+@media(min-width:720px){.brand img.lockup{height:58px}}
 .ic{width:36px;height:36px;display:grid;place-items:center;border-radius:11px;color:var(--navy);background:#fff;border:1px solid var(--line)}
 .tabs{display:flex;gap:7px;overflow-x:auto;padding:8px 14px;background:#fff;border-bottom:1px solid var(--line);scrollbar-width:none}
 .tabs::-webkit-scrollbar{display:none}
