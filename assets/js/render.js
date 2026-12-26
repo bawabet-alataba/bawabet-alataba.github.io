@@ -124,7 +124,7 @@ function header(site, base, active) {
     <div class="tb-left"><a class="tb-link" href="${base}about.html">من نحن</a><a class="tb-link" href="${base}search.html">بحث</a><a class="tb-link" href="${base}privacy.html">سياسة الخصوصية</a></div>
   </div></div>
   <header class="header" id="hdr"><div class="wrap">
-    <a class="logo" href="${base}index.html"><img class="logo-plate" src="${base}assets/brand/ataba_1_lockup_wide.svg" alt="${esc(site.name)} — ${esc(site.tagline || '')}" width="1600" height="500"></a>
+    <a class="logo" href="${base}index.html"><img class="logo-plate" src="${base}assets/brand/ataba_1_lockup_wide_inverse.svg" alt="${esc(site.name)} — ${esc(site.tagline || '')}" width="1600" height="500"></a>
     <nav class="nav"><a href="${base}index.html"${active === 'home' ? ' class="active"' : ''}>الرئيسية</a>${nav}</nav>
     <div class="hdr-actions">
       <button class="icon-btn menu-btn" id="menuBtn" aria-label="القائمة"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
@@ -168,7 +168,7 @@ function footer(site, base) {
 
 function shell({ site, base = '', title, desc, canonical, active, body, jsonld, jsonldExtra, ogType = 'website', ogImage, noIndex, headExtra = '' }) {
   const full = abs(site, canonical || '');
-  const img = ogImage ? abs(site, ogImage) : abs(site, 'img/og-cover.png');
+  const img = ogImage ? abs(site, ogImage) : abs(site, 'assets/brand/og-1200x630.png');
   return `<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
@@ -180,7 +180,7 @@ function shell({ site, base = '', title, desc, canonical, active, body, jsonld, 
 <link rel="alternate" type="application/rss+xml" title="${esc(site.name)}" href="${esc(abs(site, 'feed.xml'))}">
 ${headExtra}
 ${noIndex ? '<meta name="robots" content="noindex,follow">' : '<meta name="robots" content="index,follow,max-image-preview:large">'}
-<meta name="theme-color" content="#0d1424">
+<meta name="theme-color" content="#0A0F18">
 <meta property="og:site_name" content="${esc(site.name)}">
 <meta property="og:type" content="${ogType}">
 <meta property="og:title" content="${esc(title)}">
@@ -271,7 +271,7 @@ export function renderHome(site, all) {
   if (!articles.length) {
     const body = `<main class="wrap">
       <div class="pagehead reveal" style="text-align:center;padding:56px 30px">
-        <span class="logo-mark" style="margin:0 auto 18px;width:64px;height:64px;border-radius:20px;font-size:28px">${esc(site.logoLetter || site.name.slice(0, 1))}</span>
+        <img class="logo-mark" src="${abs(site, 'assets/brand/ataba_1_mark.svg')}" alt="" style="margin:0 auto 18px;width:72px;height:72px;object-fit:contain;background:none;border-radius:0;display:block">
         <h1 style="font-size:30px">${esc(site.name)}</h1>
         <p style="margin:10px auto 0;max-width:520px">${esc(site.description || '')}</p>
         <p style="margin-top:18px;font-weight:800;color:var(--ink)">الموقع جاهز — أول خبر هيظهر هنا فورًا.</p>
@@ -358,7 +358,7 @@ export function renderHome(site, all) {
     '@context': 'https://schema.org', '@type': 'Organization', '@id': abs(site, '') + '#organization',
     name: site.name, alternateName: 'Mansheet', url: abs(site, ''), description: site.description || '',
     logo: { '@type': 'ImageObject', url: abs(site, 'assets/brand/mark-512.png'), width: 512, height: 512 },
-    image: abs(site, 'img/og-cover.png'),
+    image: abs(site, 'assets/brand/og-1200x630.png'),
   };
   return shell({
     site, base: '', title: `${site.name} — ${site.tagline || 'أخبار في لحظة'}`,
@@ -494,7 +494,7 @@ export function renderArticle(site, all, a) {
       <h1>${esc(a.title)}</h1>
       ${a.lead ? `<p class="lead">${esc(a.lead)}</p>` : a.description ? `<p class="lead">${esc(a.description)}</p>` : ''}
       <div class="article-meta">
-        <span class="author"><span class="avatar">${esc((a.author || site.name).slice(0, 1))}</span><b>${esc(a.author || site.author || site.name)}</b></span>
+        <span class="author"><img class="avatar" src="${abs(site, 'assets/brand/ataba_1_mark.svg')}" alt="" width="24" height="24" loading="lazy"><b>${esc(a.author || site.author || site.name)}</b></span>
         <span class="sep"></span>
         <time datetime="${esc(a.date)}" data-rel="${esc(a.date)}">${relText(a.date)}</time>
         <span class="sep"></span><span>${fmtDateTime(a.date)}</span>
