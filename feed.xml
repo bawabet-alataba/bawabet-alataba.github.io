@@ -6,8 +6,16 @@
     <atom:link href="https://bawabet-alataba.github.io/feed.xml" rel="self" type="application/rss+xml" />
     <description>بوابة إخبارية مصرية مستقلة: أخبار مصر والمحافظات والاقتصاد والفن والصحة والرياضة والعالم، بمصادرها الرسمية.</description>
     <language>ar-eg</language>
-    <lastBuildDate>Wed, 30 Dec 2026 10:24:35 +0200</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 10:25:42 +0200</lastBuildDate>
     <generator>mansheet</generator>
+    <item>
+      <title>ورشة النسيج اليدوي في «دار النسجيات المرسمة» بحلوان تستقبل المتدربين الاثنين والأربعاء</title>
+      <link>https://bawabet-alataba.github.io/articles/bawabet-helwan-textile-workshop-30-dec-2026.html</link>
+      <guid isPermaLink="true">https://bawabet-alataba.github.io/articles/bawabet-helwan-textile-workshop-30-dec-2026.html</guid>
+      <description>الورشة تدريب عملي على الأنوال اليدوية تحت رعاية وزارة الثقافة وقطاع الفنون التشكيلية، وتُقام بمقر الدار في امتداد شارع راغب القبلي بالعاشرة صباحًا.</description>
+      <category>حِرَف ومهن</category>
+      <pubDate>Wed, 30 Dec 2026 10:25:42 +0200</pubDate>
+    </item>
     <item>
       <title>وزير التموين يترأس اجتماعًا موسعًا لضبط الأسواق ومنظومة متابعة تداول السلع</title>
       <link>https://bawabet-alataba.github.io/articles/bawabet-supply-minister-markets-meeting-30-dec-2026.html</link>
@@ -159,14 +167,6 @@
       <description>وزير التخطيط أحمد رستم قال إن البرنامج الوطني للتحول الاقتصادي 2027-2030 يستهدف رفع الحد الأدنى للأجور في الحكومة والقطاع العام من 8 آلاف إلى 15 ألف جنيه، مع تحسين أجور المعلمين وحوافز هيئة التدريس.</description>
       <category>اقتصاد</category>
       <pubDate>Thu, 24 Dec 2026 13:00:00 +0200</pubDate>
-    </item>
-    <item>
-      <title>«تنمية المشروعات» توقّع مذكرة تفاهم لدعم رواد الأعمال وتأهيل الشركات الصغيرة</title>
-      <link>https://bawabet-alataba.github.io/articles/smallbiz-business-arabi-mou.html</link>
-      <guid isPermaLink="true">https://bawabet-alataba.github.io/articles/smallbiz-business-arabi-mou.html</guid>
-      <description>جهاز تنمية المشروعات المتوسطة والصغيرة ومتناهية الصغر وقّع مذكرة تفاهم مع منصة Business بالعربي لدعم رواد الأعمال وتقديم برامج تعليمية وتطوير قدرات أصحاب المشروعات.</description>
-      <category>اقتصاد</category>
-      <pubDate>Wed, 23 Dec 2026 11:37:00 +0200</pubDate>
     </item>
   </channel>
 </rss>
