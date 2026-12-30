@@ -6,8 +6,16 @@
     <atom:link href="https://bawabet-alataba.github.io/feed.xml" rel="self" type="application/rss+xml" />
     <description>بوابة إخبارية مصرية مستقلة: أخبار مصر والمحافظات والاقتصاد والفن والصحة والرياضة والعالم، بمصادرها الرسمية.</description>
     <language>ar-eg</language>
-    <lastBuildDate>Wed, 30 Dec 2026 18:20:18 +0200</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 18:21:18 +0200</lastBuildDate>
     <generator>mansheet</generator>
+    <item>
+      <title>«مستقبل مصر»: دعم القطاع الخاص في مقدمة الأولويات وتوجيه بتذليل عقبات المستثمرين الزراعيين</title>
+      <link>https://bawabet-alataba.github.io/articles/bawabet-future-egypt-private-sector-30-dec-2026.html</link>
+      <guid isPermaLink="true">https://bawabet-alataba.github.io/articles/bawabet-future-egypt-private-sector-30-dec-2026.html</guid>
+      <description>رئيس الجهاز بهاء الغنام وجّه خلال اجتماع بمقر الجهاز في الضبعة بتوفير المياه وتطوير الطرق والخدمات اللوجستية ودراسة مطالب المستثمرين وتحديد آليات تنفيذها.</description>
+      <category>اقتصاد</category>
+      <pubDate>Wed, 30 Dec 2026 18:21:18 +0200</pubDate>
+    </item>
     <item>
       <title>اتحاد منتجي ومصدري الحاصلات البستانية يعقد جمعيته العمومية الخميس وينتخب 6 مقاعد</title>
       <link>https://bawabet-alataba.github.io/articles/bawabet-horticultural-exporters-assembly-30-dec-2026.html</link>
@@ -159,14 +167,6 @@
       <description>المتحدث باسم مجلس الوزراء قال إن البرنامج الوطني للتحول الاقتصادي ٢٠٢٧-٢٠٣٠ يستهدف تعظيم المشاركة في مشروعات التنمية، وإن الكيانين مملوكان بالكامل للدولة.</description>
       <category>أخبار مصر</category>
       <pubDate>Fri, 25 Dec 2026 14:32:00 +0200</pubDate>
-    </item>
-    <item>
-      <title>السياحة: ٢٤٠ ألف غرفة فندقية حاليًا ومستهدف ٤٠٠ ألف خلال السنوات المقبلة</title>
-      <link>https://bawabet-alataba.github.io/articles/tourism-400k-rooms.html</link>
-      <guid isPermaLink="true">https://bawabet-alataba.github.io/articles/tourism-400k-rooms.html</guid>
-      <description>الرئيس التنفيذي لهيئة تنشيط السياحة قال إن عدد الغرف السياحية وصل إلى ٢٤٠ ألف غرفة، مع ٤٥ ألف غرفة قيد الإنشاء، وإن الاستراتيجية تقوم على ثلاثة محاور.</description>
-      <category>اقتصاد</category>
-      <pubDate>Fri, 25 Dec 2026 14:30:00 +0200</pubDate>
     </item>
   </channel>
 </rss>
