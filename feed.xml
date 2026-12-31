@@ -6,8 +6,17 @@
     <atom:link href="https://bawabet-alataba.github.io/feed.xml" rel="self" type="application/rss+xml" />
     <description>بوابة إخبارية مصرية مستقلة: أخبار مصر والمحافظات والاقتصاد والفن والصحة والرياضة والعالم، بمصادرها الرسمية.</description>
     <language>ar-eg</language>
-    <lastBuildDate>Thu, 31 Dec 2026 18:32:45 +0200</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 23:30:04 +0200</lastBuildDate>
     <generator>mansheet</generator>
+    <item>
+      <title>أوراق منسية رواية للكاتب الشفيع بله</title>
+      <link>https://bawabet-alataba.github.io/articles/news-20261231-63.html</link>
+      <guid isPermaLink="true">https://bawabet-alataba.github.io/articles/news-20261231-63.html</guid>
+      <description>لم تكن مجرد أوراق قديمة، بل كانت حكايات خبّأها الزمن، ومشاعر عجز أصحابها عن البوح بها.
+بين رسائل لم تصل، وذكريات لم تمت، وأسماء غابت عن الحياة لكنها بقيت عالقة في الذاكرة، تبدأ حكاية إنسان يعود إلى ما</description>
+      <category>أخبار مصر</category>
+      <pubDate>Thu, 31 Dec 2026 23:30:04 +0200</pubDate>
+    </item>
     <item>
       <title>وزير العمل يوجه بتكثيف التواجد الميداني في المناطق الصناعية ودعم التشغيل</title>
       <link>https://bawabet-alataba.github.io/articles/bawabet-labour-industrial-zones-field-31-dec-2026.html</link>
@@ -159,14 +168,6 @@
       <description>محمد جيمي، من مواليد ٢٠٠١، يعمل في المونتاج وإنتاج فيديوهات الذكاء الاصطناعي والتصميم الجرافيكي وإدارة السوشيال ميديا، ومؤسس «محمد جيمي ميديا» التي يدير من خلالها خدماته.</description>
       <category>فن</category>
       <pubDate>Sat, 26 Dec 2026 04:56:33 +0200</pubDate>
-    </item>
-    <item>
-      <title>«العمل»: ٥٧٨٤ فرصة عمل جديدة في ١٠ محافظات خلال ديسمبر</title>
-      <link>https://bawabet-alataba.github.io/articles/jobs-5784-december.html</link>
-      <guid isPermaLink="true">https://bawabet-alataba.github.io/articles/jobs-5784-december.html</guid>
-      <description>وزير العمل حسن رداد أعلن إصدار نشرة التوظيف الأسبوعية التي تضم 5784 فرصة عمل وفرتها 45 شركة من القطاع الخاص في 10 محافظات، مع فتح باب التقديم خلال ديسمبر.</description>
-      <category>اقتصاد</category>
-      <pubDate>Fri, 25 Dec 2026 17:25:00 +0200</pubDate>
     </item>
   </channel>
 </rss>
