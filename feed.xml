@@ -6,8 +6,16 @@
     <atom:link href="https://bawabet-alataba.github.io/feed.xml" rel="self" type="application/rss+xml" />
     <description>بوابة إخبارية مصرية مستقلة: أخبار مصر والمحافظات والاقتصاد والفن والصحة والرياضة والعالم، بمصادرها الرسمية.</description>
     <language>ar-eg</language>
-    <lastBuildDate>Thu, 31 Dec 2026 10:31:41 +0200</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 10:32:52 +0200</lastBuildDate>
     <generator>mansheet</generator>
+    <item>
+      <title>«المالية»: التسهيلات مسار ممتد.. و60 لقاءً حواريًا مع مجتمع الأعمال في 2026</title>
+      <link>https://bawabet-alataba.github.io/articles/bawabet-finance-facilitation-dialogues-31-dec-2026.html</link>
+      <guid isPermaLink="true">https://bawabet-alataba.github.io/articles/bawabet-finance-facilitation-dialogues-31-dec-2026.html</guid>
+      <description>الوزارة قالت إن خفض تكاليف الإنتاج وتوفير السيولة وتيسير الخدمات الضريبية والجمركية أولويات طرحها مجتمع الأعمال وتستجيب لها بتشريعات وإجراءات.</description>
+      <category>اقتصاد</category>
+      <pubDate>Thu, 31 Dec 2026 10:32:52 +0200</pubDate>
+    </item>
     <item>
       <title>ميناء دمياط يستقبل أكبر حمولة بضائع في تاريخه: 154 ألف طن من خام السلاج</title>
       <link>https://bawabet-alataba.github.io/articles/bawabet-damietta-port-record-cargo-31-dec-2026.html</link>
@@ -159,14 +167,6 @@
       <description>وزارة البترول والثروة المعدنية أعلنت أن عدد الآبار المحفورة خلال عامي ٢٠٢٥ و٢٠٢٦ بلغ نحو ٨٩٠ بئرًا، بارتفاع من ٤٠٨ آبار في ٢٠٢٥ إلى ٤٨٢ في ٢٠٢٦.</description>
       <category>اقتصاد</category>
       <pubDate>Fri, 25 Dec 2026 14:36:00 +0200</pubDate>
-    </item>
-    <item>
-      <title>دار الأوبرا تفتح العام الجديد بباليه «كسارة البندق» على المسرح الكبير</title>
-      <link>https://bawabet-alataba.github.io/articles/opera-nutcracker-christmas.html</link>
-      <guid isPermaLink="true">https://bawabet-alataba.github.io/articles/opera-nutcracker-christmas.html</guid>
-      <description>دار الأوبرا المصرية انطلقت بعروض باليه «كسارة البندق» لفرقة باليه أوبرا القاهرة بمصاحبة أوركسترا أوبرا القاهرة، وسط حضور جماهيري كبير ولافتة «كامل العدد».</description>
-      <category>فن</category>
-      <pubDate>Fri, 25 Dec 2026 14:34:00 +0200</pubDate>
     </item>
   </channel>
 </rss>
