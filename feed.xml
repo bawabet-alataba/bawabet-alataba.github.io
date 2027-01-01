@@ -6,8 +6,16 @@
     <atom:link href="https://bawabet-alataba.github.io/feed.xml" rel="self" type="application/rss+xml" />
     <description>بوابة إخبارية مصرية مستقلة: أخبار مصر والمحافظات والاقتصاد والفن والصحة والرياضة والعالم، بمصادرها الرسمية.</description>
     <language>ar-eg</language>
-    <lastBuildDate>Thu, 31 Dec 2026 23:30:04 +0200</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 10:08:58 +0200</lastBuildDate>
     <generator>mansheet</generator>
+    <item>
+      <title>وزير الصناعة يبحث مع «جرجوب الاقتصادية» جذب استثمارات صناعية ولوجستية</title>
+      <link>https://bawabet-alataba.github.io/articles/bawabet-jarjoub-industrial-zone-1-jan-2027.html</link>
+      <guid isPermaLink="true">https://bawabet-alataba.github.io/articles/bawabet-jarjoub-industrial-zone-1-jan-2027.html</guid>
+      <description>خالد هاشم: تنوع المناطق الاقتصادية يوفر للمستثمر الصناعي منظومة مرنة، وأولويات التعاون تشمل معدات شبكات الكهرباء والطاقة الشمسية والتحلية والصناعات الغذائية ومواد البناء.</description>
+      <category>اقتصاد</category>
+      <pubDate>Fri, 01 Jan 2027 10:08:58 +0200</pubDate>
+    </item>
     <item>
       <title>أوراق منسية رواية للكاتب الشفيع بله</title>
       <link>https://bawabet-alataba.github.io/articles/news-20261231-63.html</link>
@@ -160,14 +168,6 @@
       <description>الوزارة تواصل تحويل المنافذ التموينية والتجارية إلى علامة موحدة، بمشروع يستهدف تطوير نحو 40 ألف منفذ على مستوى الجمهورية.</description>
       <category>أخبار مصر</category>
       <pubDate>Mon, 28 Dec 2026 11:11:48 +0200</pubDate>
-    </item>
-    <item>
-      <title>محمد جيمي</title>
-      <link>https://bawabet-alataba.github.io/articles/mohamed-gemy.html</link>
-      <guid isPermaLink="true">https://bawabet-alataba.github.io/articles/mohamed-gemy.html</guid>
-      <description>محمد جيمي، من مواليد ٢٠٠١، يعمل في المونتاج وإنتاج فيديوهات الذكاء الاصطناعي والتصميم الجرافيكي وإدارة السوشيال ميديا، ومؤسس «محمد جيمي ميديا» التي يدير من خلالها خدماته.</description>
-      <category>فن</category>
-      <pubDate>Sat, 26 Dec 2026 04:56:33 +0200</pubDate>
     </item>
   </channel>
 </rss>
