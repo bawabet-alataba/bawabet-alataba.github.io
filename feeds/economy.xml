@@ -6,8 +6,16 @@
     <atom:link href="https://bawabet-alataba.github.io/feeds/economy.xml" rel="self" type="application/rss+xml" />
     <description>اقتصاد مصر وأسعار السوق.</description>
     <language>ar-eg</language>
-    <lastBuildDate>Sat, 02 Jan 2027 10:25:03 +0200</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 10:26:04 +0200</lastBuildDate>
     <generator>mansheet</generator>
+    <item>
+      <title>صادرات الخدمات الرقمية عند 7.4 مليار دولار ومستهدف 12 مليارًا بحلول 2030</title>
+      <link>https://bawabet-alataba.github.io/articles/bawabet-digital-services-exports-2-jan-2027.html</link>
+      <guid isPermaLink="true">https://bawabet-alataba.github.io/articles/bawabet-digital-services-exports-2-jan-2027.html</guid>
+      <description>مستشار التحول الرقمي: قطاع الاتصالات وتكنولوجيا المعلومات ينمو 19.2% سنويًا، و15 علامة عالمية تصنع الهواتف محليًا بإنتاج يقارب 12 مليون جهاز.</description>
+      <category>اقتصاد</category>
+      <pubDate>Sat, 02 Jan 2027 10:26:04 +0200</pubDate>
+    </item>
     <item>
       <title>وزير النقل: توطين صناعة القطارات ومكوناتها يقلل تكلفة المشروعات والاعتماد على الخارج</title>
       <link>https://bawabet-alataba.github.io/articles/bawabet-transport-localization-trains-2-jan-2027.html</link>
@@ -159,14 +167,6 @@
       <description>الرئيس التنفيذي لهيئة تنشيط السياحة قال إن عدد الغرف السياحية وصل إلى ٢٤٠ ألف غرفة، مع ٤٥ ألف غرفة قيد الإنشاء، وإن الاستراتيجية تقوم على ثلاثة محاور.</description>
       <category>اقتصاد</category>
       <pubDate>Fri, 25 Dec 2026 14:30:00 +0200</pubDate>
-    </item>
-    <item>
-      <title>وزير التخطيط: الحد الأدنى للأجور في الحكومة والقطاع العام يرتفع إلى ١٥ ألف جنيه بحلول ٢٠٢٩/٢٠٣٠</title>
-      <link>https://bawabet-alataba.github.io/articles/wages-minimum-15k-2030.html</link>
-      <guid isPermaLink="true">https://bawabet-alataba.github.io/articles/wages-minimum-15k-2030.html</guid>
-      <description>وزير التخطيط أحمد رستم قال إن البرنامج الوطني للتحول الاقتصادي 2027-2030 يستهدف رفع الحد الأدنى للأجور في الحكومة والقطاع العام من 8 آلاف إلى 15 ألف جنيه، مع تحسين أجور المعلمين وحوافز هيئة التدريس.</description>
-      <category>اقتصاد</category>
-      <pubDate>Thu, 24 Dec 2026 13:00:00 +0200</pubDate>
     </item>
   </channel>
 </rss>
