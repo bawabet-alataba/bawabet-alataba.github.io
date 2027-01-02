@@ -6,8 +6,16 @@
     <atom:link href="https://bawabet-alataba.github.io/feeds/economy.xml" rel="self" type="application/rss+xml" />
     <description>اقتصاد مصر وأسعار السوق.</description>
     <language>ar-eg</language>
-    <lastBuildDate>Fri, 01 Jan 2027 18:30:14 +0200</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 10:25:03 +0200</lastBuildDate>
     <generator>mansheet</generator>
+    <item>
+      <title>وزير النقل: توطين صناعة القطارات ومكوناتها يقلل تكلفة المشروعات والاعتماد على الخارج</title>
+      <link>https://bawabet-alataba.github.io/articles/bawabet-transport-localization-trains-2-jan-2027.html</link>
+      <guid isPermaLink="true">https://bawabet-alataba.github.io/articles/bawabet-transport-localization-trains-2-jan-2027.html</guid>
+      <description>كامل الوزير: مصانع محلية تعمل في هذا المجال منها «نيرك» بشرق بورسعيد و«سيماف» ومصنع ببرج العرب، وتوجيهات رئاسية بتشغيل المشروعات فور الانتهاء من تنفيذها.</description>
+      <category>اقتصاد</category>
+      <pubDate>Sat, 02 Jan 2027 10:25:03 +0200</pubDate>
+    </item>
     <item>
       <title>ضبط مصنع بن غير مرخص بالقليوبية: أكثر من طن بن حبوب و2350 عبوة بعلامة وهمية</title>
       <link>https://bawabet-alataba.github.io/articles/bawabet-qalyubia-coffee-factory-1-jan-2027.html</link>
@@ -159,14 +167,6 @@
       <description>وزير التخطيط أحمد رستم قال إن البرنامج الوطني للتحول الاقتصادي 2027-2030 يستهدف رفع الحد الأدنى للأجور في الحكومة والقطاع العام من 8 آلاف إلى 15 ألف جنيه، مع تحسين أجور المعلمين وحوافز هيئة التدريس.</description>
       <category>اقتصاد</category>
       <pubDate>Thu, 24 Dec 2026 13:00:00 +0200</pubDate>
-    </item>
-    <item>
-      <title>«تنمية المشروعات» توقّع مذكرة تفاهم لدعم رواد الأعمال وتأهيل الشركات الصغيرة</title>
-      <link>https://bawabet-alataba.github.io/articles/smallbiz-business-arabi-mou.html</link>
-      <guid isPermaLink="true">https://bawabet-alataba.github.io/articles/smallbiz-business-arabi-mou.html</guid>
-      <description>جهاز تنمية المشروعات المتوسطة والصغيرة ومتناهية الصغر وقّع مذكرة تفاهم مع منصة Business بالعربي لدعم رواد الأعمال وتقديم برامج تعليمية وتطوير قدرات أصحاب المشروعات.</description>
-      <category>اقتصاد</category>
-      <pubDate>Wed, 23 Dec 2026 11:37:00 +0200</pubDate>
     </item>
   </channel>
 </rss>

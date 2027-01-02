@@ -6,8 +6,16 @@
     <atom:link href="https://bawabet-alataba.github.io/feed.xml" rel="self" type="application/rss+xml" />
     <description>بوابة إخبارية مصرية مستقلة: أخبار مصر والمحافظات والاقتصاد والفن والصحة والرياضة والعالم، بمصادرها الرسمية.</description>
     <language>ar-eg</language>
-    <lastBuildDate>Fri, 01 Jan 2027 18:30:14 +0200</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 10:25:03 +0200</lastBuildDate>
     <generator>mansheet</generator>
+    <item>
+      <title>وزير النقل: توطين صناعة القطارات ومكوناتها يقلل تكلفة المشروعات والاعتماد على الخارج</title>
+      <link>https://bawabet-alataba.github.io/articles/bawabet-transport-localization-trains-2-jan-2027.html</link>
+      <guid isPermaLink="true">https://bawabet-alataba.github.io/articles/bawabet-transport-localization-trains-2-jan-2027.html</guid>
+      <description>كامل الوزير: مصانع محلية تعمل في هذا المجال منها «نيرك» بشرق بورسعيد و«سيماف» ومصنع ببرج العرب، وتوجيهات رئاسية بتشغيل المشروعات فور الانتهاء من تنفيذها.</description>
+      <category>اقتصاد</category>
+      <pubDate>Sat, 02 Jan 2027 10:25:03 +0200</pubDate>
+    </item>
     <item>
       <title>ضبط مصنع بن غير مرخص بالقليوبية: أكثر من طن بن حبوب و2350 عبوة بعلامة وهمية</title>
       <link>https://bawabet-alataba.github.io/articles/bawabet-qalyubia-coffee-factory-1-jan-2027.html</link>
@@ -160,14 +168,6 @@
       <description>خالد هاشم قال إن التكامل الصناعي يعني أن تتخصص كل دولة في مراحل الإنتاج التي تملك فيها ميزة تنافسية، بما يخفض التكاليف ويرفع القيمة المضافة.</description>
       <category>اقتصاد</category>
       <pubDate>Tue, 29 Dec 2026 10:17:21 +0200</pubDate>
-    </item>
-    <item>
-      <title>حصاد التموين 2026: 5 ملايين طن قمح محلي و179 فرع «كاري أون» و114 مكتب سجل تجاري</title>
-      <link>https://bawabet-alataba.github.io/articles/bawabet-supply-ministry-2026-harvest-23-dec-2026.html</link>
-      <guid isPermaLink="true">https://bawabet-alataba.github.io/articles/bawabet-supply-ministry-2026-harvest-23-dec-2026.html</guid>
-      <description>الوزارة استعرضت أبرز أرقامها: 89 صومعة بطاقة 4.4 مليون طن، و707 أسواق لليوم الواحد، و178 مليار جنيه دعمًا للسلع التموينية والخبز.</description>
-      <category>أخبار مصر</category>
-      <pubDate>Mon, 28 Dec 2026 18:18:42 +0200</pubDate>
     </item>
   </channel>
 </rss>
